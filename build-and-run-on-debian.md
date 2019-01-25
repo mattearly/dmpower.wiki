@@ -7,7 +7,7 @@
    `apt-get install gcc`
    `apt-get install libboost-filesystem-dev`
    `apt-get install make`
-   try step 5 again
+   try step 4 again
 
 
 
